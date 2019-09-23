@@ -19,7 +19,7 @@
 
 
 ### cumacs设置的快捷键
-- 快捷菜单 <kbd>C-escape</kbd> 
+- 快捷菜单 <kbd>M-`</kbd> 
 - 打开文件 <kbd>C-x C-f</kbd>
 - 打开最近的文件 <kbd>C-x C-r</kbd>
 - 切换Buffer <kbd>C-x b</kbd>

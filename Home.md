@@ -4,8 +4,11 @@
 1. 安装Emacs [下载](https://www.gnu.org/software/emacs/)
 2. 下载cumacs  [下载](https://github.com/napfy/cumacs/archive/master.zip)
 3. 安装字体(可选) 可以选择fonts目录下的开源字体文件，也可以自行安装和设置自己喜欢的字体。
+
 `(set-face-font 'default (font-spec :family "Fira Code" :size 16));英文字体`
+
 `(set-fontset-font t 'han (font-spec :family "SourceHanSerifSC-Regular" :size 16));思源中文字体`
+
 4. 了解Emacs基础操作 进入Emacs,然后通过顶部的帮助菜单选择Emacs tutorial，这里可以选择中文。
 5. 心理准备 你将踏上使用Emacs的不归路，请保护好你的左手小拇指和Ctrl键。:)
 

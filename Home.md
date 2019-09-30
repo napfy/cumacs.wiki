@@ -22,7 +22,7 @@
 
 
 ### cumacs设置的快捷键
-- 快捷菜单 <kbd>M-`</kbd> 
+- 快捷菜单 <kbd>M-\`</kbd> 
 - 打开文件 <kbd>C-x C-f</kbd>
 - 打开最近的文件 <kbd>C-x C-r</kbd>
 - 切换Buffer <kbd>C-x b</kbd>
@@ -32,7 +32,7 @@
 - 项目内即时grep查找 <kbd>C-c g</kbd>
 - grep查找 <kbd>C-c r</kbd>
 - 项目内正则表达式搜索 <kbd>C-c C-g</kbd>
-- 设置选中标记 <kbd>C-`</kbd>
+- 设置选中标记 <kbd>C-\`</kbd>
 - 切换到另一个窗口 <kbd>C-o</kbd>
 - 切换回上一个窗口 <kbd>C-S-o</kbd>
 - 切换到指定窗口 <kbd>M-o</kbd>

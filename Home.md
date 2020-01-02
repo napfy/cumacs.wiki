@@ -11,6 +11,7 @@
 
 4. 了解Emacs基础操作 进入Emacs,然后通过顶部的帮助菜单选择Emacs tutorial，这里可以选择中文。
 5. 心理准备 你将踏上使用Emacs的不归路，请保护好你的左手小拇指和Ctrl键。:)
+6. MacOS用户强烈建议使用brew cask install emacs-mac命令进行安装。该版本兼容性最佳。
 
 ## 安装
 找到你的.emacs 启动文件,加入一行

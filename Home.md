@@ -72,7 +72,15 @@
 ### Node Javascript 开发 ###
 
 ### Rust 开发 ###
+#### 设置 CARGO_HOME PATH
+- export CARGO_HOME="$HOME/.cargo"
+- export PATH="$PATH:$CARGO_HOME/bin"
 
 ### Go 开发 ###
-
+#### 设置 GOROOT GOPATH PATH
+#### 安装 gopls
+- go get golang.org/x/tools/gopls@latest
+- GO111MODULE=on go get golang.org/x/tools/gopls@latest
+#### 安装 godlv
+- go get -u github.com/go-delve/delve/cmd/dlv
 ### Python 开发 ###
